@@ -1,0 +1,87 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  background: #0f1724;
+  color: #e8edf5;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.app { width: 100%; max-width: 440px; }
+
+.header { text-align: center; margin-bottom: 20px; }
+.header h1 { font-size: 30px; letter-spacing: 2px; color: #4ade80; }
+.subtitle { font-size: 13px; color: #7c8ba1; margin-top: 6px; }
+
+.scoreboard {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.score-box {
+  flex: 1;
+  background: #162033;
+  border: 1px solid #25324a;
+  border-radius: 10px;
+  padding: 12px 8px;
+  text-align: center;
+}
+.score-label { display: block; font-size: 12px; color: #7c8ba1; }
+.score-value { display: block; font-size: 24px; font-weight: 600; color: #f1f5f9; margin-top: 4px; }
+
+.controls-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+.difficulty { font-size: 13px; color: #9aa8bd; display: flex; align-items: center; gap: 6px; }
+.difficulty select {
+  background: #162033; color: #e8edf5; border: 1px solid #25324a;
+  border-radius: 6px; padding: 6px 8px; font-size: 13px;
+}
+.btn {
+  background: #25324a; color: #e8edf5; border: none;
+  border-radius: 6px; padding: 7px 14px; font-size: 13px; cursor: pointer;
+}
+.btn:hover { background: #2f3f5c; }
+.btn-primary { background: #22c55e; color: #06210f; font-weight: 600; }
+.btn-primary:hover { background: #4ade80; }
+
+.stage { position: relative; width: 100%; aspect-ratio: 1 / 1; }
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #0b1220;
+  border: 1px solid #25324a;
+  border-radius: 10px;
+}
+.overlay {
+  position: absolute; inset: 0;
+  background: rgba(11, 18, 32, 0.85);
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 10px;
+}
+.overlay.hidden { display: none; }
+.overlay-card { text-align: center; padding: 20px; }
+.overlay-card h2 { font-size: 22px; margin-bottom: 10px; color: #4ade80; }
+.overlay-card p { font-size: 13px; color: #9aa8bd; margin-bottom: 18px; }
+
+.dpad { display: flex; flex-direction: column; align-items: center; gap: 6px; margin-top: 18px; }
+.dpad-row { display: flex; gap: 6px; }
+.dpad-btn {
+  width: 54px; height: 44px;
+  background: #162033; color: #cbd5e1;
+  border: 1px solid #25324a; border-radius: 8px;
+  font-size: 20px; cursor: pointer; user-select: none;
+}
+.dpad-btn:active { background: #22c55e; color: #06210f; }
+
+.tips { text-align: center; margin-top: 18px; font-size: 12px; color: #5f6f87; }
+
+@media (min-width: 520px) { .dpad { display: none; } }

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>贪吃蛇 · Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>贪吃蛇</h1>
+      <p class="subtitle">原生 JavaScript + Canvas 实现</p>
+    </header>
+
+    <section class="scoreboard">
+      <div class="score-box">
+        <span class="score-label">得分</span>
+        <span class="score-value" id="score">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">最高分</span>
+        <span class="score-value" id="best">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">长度</span>
+        <span class="score-value" id="length">3</span>
+      </div>
+    </section>
+
+    <section class="controls-bar">
+      <label class="difficulty">
+        难度
+        <select id="difficulty">
+          <option value="easy">简单</option>
+          <option value="normal" selected>普通</option>
+          <option value="hard">困难</option>
+        </select>
+      </label>
+      <button id="restart" class="btn btn-primary">重新开始</button>
+      <button id="pause" class="btn">暂停</button>
+    </section>
+
+    <section class="stage">
+      <canvas id="game" width="400" height="400" aria-label="贪吃蛇游戏区域"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="overlay-card">
+          <h2 id="overlay-title">准备好了吗？</h2>
+          <p id="overlay-desc">按方向键或滑动屏幕开始</p>
+          <button id="overlay-btn" class="btn btn-primary">开始游戏</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="dpad" aria-label="方向控制">
+      <button class="dpad-btn" data-dir="up">↑</button>
+      <div class="dpad-row">
+        <button class="dpad-btn" data-dir="left">←</button>
+        <button class="dpad-btn" data-dir="down">↓</button>
+        <button class="dpad-btn" data-dir="right">→</button>
+      </div>
+    </section>
+
+    <footer class="tips">
+      <p>方向键 / WASD 移动 · 空格暂停 · 手机滑动屏幕</p>
+    </footer>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
