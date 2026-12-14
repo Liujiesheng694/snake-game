@@ -5,7 +5,8 @@
 
 ## 在线试玩
 
-> 部署到 GitHub Pages 后，把链接填在这里。
+[点击在线试玩贪吃蛇](https://liujiesheng694.github.io/snake-game/)
+
 
 ## 功能
 
